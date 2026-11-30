@@ -1,0 +1,3985 @@
+{
+  "proximoId": 399,
+  "itens": [
+    {
+      "id": 1,
+      "talhaoId": 1,
+      "umidadeSolo": 28.5,
+      "temperatura": 28.72,
+      "umidadeAr": 59.42,
+      "precipitacao24h": 11.6,
+      "dataHora": "2026-10-01T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 2,
+      "talhaoId": 1,
+      "umidadeSolo": 37.2,
+      "temperatura": 24.11,
+      "umidadeAr": 82.88,
+      "precipitacao24h": 8.8,
+      "dataHora": "2026-10-02T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 3,
+      "talhaoId": 1,
+      "umidadeSolo": 38.1,
+      "temperatura": 26.45,
+      "umidadeAr": 72.62,
+      "precipitacao24h": 7.4,
+      "dataHora": "2026-10-03T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 4,
+      "talhaoId": 1,
+      "umidadeSolo": 33.0,
+      "temperatura": 27.67,
+      "umidadeAr": 66.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-04T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 5,
+      "talhaoId": 1,
+      "umidadeSolo": 34.1,
+      "temperatura": 25.34,
+      "umidadeAr": 78.62,
+      "precipitacao24h": 1.2,
+      "dataHora": "2026-10-05T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 6,
+      "talhaoId": 1,
+      "umidadeSolo": 29.9,
+      "temperatura": 25.97,
+      "umidadeAr": 70.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-06T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 7,
+      "talhaoId": 1,
+      "umidadeSolo": 25.1,
+      "temperatura": 28.71,
+      "umidadeAr": 59.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-07T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 8,
+      "talhaoId": 1,
+      "umidadeSolo": 19.6,
+      "temperatura": 31.1,
+      "umidadeAr": 51.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-08T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 9,
+      "talhaoId": 1,
+      "umidadeSolo": 15.3,
+      "temperatura": 32.12,
+      "umidadeAr": 45.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-09T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 10,
+      "talhaoId": 1,
+      "umidadeSolo": 26.4,
+      "temperatura": 29.43,
+      "umidadeAr": 56.5,
+      "precipitacao24h": 12.8,
+      "dataHora": "2026-10-10T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 11,
+      "talhaoId": 1,
+      "umidadeSolo": 59.8,
+      "temperatura": 23.35,
+      "umidadeAr": 83.46,
+      "precipitacao24h": 38.6,
+      "dataHora": "2026-10-11T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 12,
+      "talhaoId": 1,
+      "umidadeSolo": 47.0,
+      "temperatura": 27.57,
+      "umidadeAr": 67.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-12T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 13,
+      "talhaoId": 1,
+      "umidadeSolo": 37.3,
+      "temperatura": 29.55,
+      "umidadeAr": 59.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-13T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 14,
+      "talhaoId": 1,
+      "umidadeSolo": 39.3,
+      "temperatura": 29.66,
+      "umidadeAr": 61.54,
+      "precipitacao24h": 9.4,
+      "dataHora": "2026-10-14T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 15,
+      "talhaoId": 1,
+      "umidadeSolo": 69.7,
+      "temperatura": 23.1,
+      "umidadeAr": 88.75,
+      "precipitacao24h": 37.6,
+      "dataHora": "2026-10-15T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 16,
+      "talhaoId": 1,
+      "umidadeSolo": 58.1,
+      "temperatura": 26.12,
+      "umidadeAr": 74.75,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-16T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 17,
+      "talhaoId": 1,
+      "umidadeSolo": 47.0,
+      "temperatura": 27.41,
+      "umidadeAr": 69.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-17T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 18,
+      "talhaoId": 1,
+      "umidadeSolo": 34.2,
+      "temperatura": 28.68,
+      "umidadeAr": 61.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-18T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 19,
+      "talhaoId": 1,
+      "umidadeSolo": 30.2,
+      "temperatura": 28.67,
+      "umidadeAr": 63.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-19T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 20,
+      "talhaoId": 1,
+      "umidadeSolo": 25.6,
+      "temperatura": 30.44,
+      "umidadeAr": 58.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-20T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 21,
+      "talhaoId": 1,
+      "umidadeSolo": 41.8,
+      "temperatura": 27.39,
+      "umidadeAr": 71.38,
+      "precipitacao24h": 19.8,
+      "dataHora": "2026-10-21T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 22,
+      "talhaoId": 1,
+      "umidadeSolo": 31.3,
+      "temperatura": 29.25,
+      "umidadeAr": 64.54,
+      "precipitacao24h": 2.2,
+      "dataHora": "2026-10-22T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 23,
+      "talhaoId": 1,
+      "umidadeSolo": 27.5,
+      "temperatura": 29.32,
+      "umidadeAr": 64.67,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-23T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 24,
+      "talhaoId": 1,
+      "umidadeSolo": 22.9,
+      "temperatura": 30.71,
+      "umidadeAr": 55.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-24T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 25,
+      "talhaoId": 1,
+      "umidadeSolo": 19.9,
+      "temperatura": 31.36,
+      "umidadeAr": 52.21,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-25T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 26,
+      "talhaoId": 1,
+      "umidadeSolo": 21.8,
+      "temperatura": 28.14,
+      "umidadeAr": 67.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-26T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 27,
+      "talhaoId": 1,
+      "umidadeSolo": 23.4,
+      "temperatura": 26.13,
+      "umidadeAr": 74.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-27T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 28,
+      "talhaoId": 1,
+      "umidadeSolo": 36.9,
+      "temperatura": 25.75,
+      "umidadeAr": 80.5,
+      "precipitacao24h": 19.6,
+      "dataHora": "2026-10-28T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 29,
+      "talhaoId": 1,
+      "umidadeSolo": 32.2,
+      "temperatura": 26.68,
+      "umidadeAr": 75.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-29T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 30,
+      "talhaoId": 1,
+      "umidadeSolo": 40.2,
+      "temperatura": 26.42,
+      "umidadeAr": 78.04,
+      "precipitacao24h": 12.6,
+      "dataHora": "2026-10-30T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 31,
+      "talhaoId": 1,
+      "umidadeSolo": 36.1,
+      "temperatura": 26.67,
+      "umidadeAr": 73.86,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-31T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 32,
+      "talhaoId": 2,
+      "umidadeSolo": 43.4,
+      "temperatura": 25.32,
+      "umidadeAr": 81.33,
+      "precipitacao24h": 7.2,
+      "dataHora": "2026-04-01T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 33,
+      "talhaoId": 2,
+      "umidadeSolo": 36.2,
+      "temperatura": 23.9,
+      "umidadeAr": 86.88,
+      "precipitacao24h": 4.0,
+      "dataHora": "2026-04-02T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 34,
+      "talhaoId": 2,
+      "umidadeSolo": 35.9,
+      "temperatura": 25.6,
+      "umidadeAr": 79.42,
+      "precipitacao24h": 4.4,
+      "dataHora": "2026-04-03T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 35,
+      "talhaoId": 2,
+      "umidadeSolo": 38.3,
+      "temperatura": 24.44,
+      "umidadeAr": 86.62,
+      "precipitacao24h": 7.2,
+      "dataHora": "2026-04-04T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 36,
+      "talhaoId": 2,
+      "umidadeSolo": 35.0,
+      "temperatura": 25.65,
+      "umidadeAr": 80.38,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-04-05T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 37,
+      "talhaoId": 2,
+      "umidadeSolo": 33.7,
+      "temperatura": 25.25,
+      "umidadeAr": 81.17,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-04-06T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 38,
+      "talhaoId": 2,
+      "umidadeSolo": 30.9,
+      "temperatura": 26.3,
+      "umidadeAr": 76.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-07T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 39,
+      "talhaoId": 2,
+      "umidadeSolo": 26.3,
+      "temperatura": 28.11,
+      "umidadeAr": 68.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-08T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 40,
+      "talhaoId": 2,
+      "umidadeSolo": 27.7,
+      "temperatura": 25.92,
+      "umidadeAr": 79.08,
+      "precipitacao24h": 1.0,
+      "dataHora": "2026-04-09T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 41,
+      "talhaoId": 2,
+      "umidadeSolo": 33.9,
+      "temperatura": 25.26,
+      "umidadeAr": 83.33,
+      "precipitacao24h": 8.2,
+      "dataHora": "2026-04-10T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 42,
+      "talhaoId": 2,
+      "umidadeSolo": 28.6,
+      "temperatura": 27.26,
+      "umidadeAr": 75.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-11T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 43,
+      "talhaoId": 2,
+      "umidadeSolo": 39.2,
+      "temperatura": 26.11,
+      "umidadeAr": 81.83,
+      "precipitacao24h": 13.6,
+      "dataHora": "2026-04-12T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 44,
+      "talhaoId": 2,
+      "umidadeSolo": 36.7,
+      "temperatura": 25.84,
+      "umidadeAr": 81.83,
+      "precipitacao24h": 1.2,
+      "dataHora": "2026-04-13T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 45,
+      "talhaoId": 2,
+      "umidadeSolo": 32.4,
+      "temperatura": 26.99,
+      "umidadeAr": 72.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-14T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 46,
+      "talhaoId": 2,
+      "umidadeSolo": 34.8,
+      "temperatura": 26.18,
+      "umidadeAr": 77.71,
+      "precipitacao24h": 4.4,
+      "dataHora": "2026-04-15T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 47,
+      "talhaoId": 2,
+      "umidadeSolo": 31.4,
+      "temperatura": 26.78,
+      "umidadeAr": 75.42,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-16T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 48,
+      "talhaoId": 2,
+      "umidadeSolo": 44.6,
+      "temperatura": 24.84,
+      "umidadeAr": 87.62,
+      "precipitacao24h": 17.6,
+      "dataHora": "2026-04-17T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 49,
+      "talhaoId": 2,
+      "umidadeSolo": 47.0,
+      "temperatura": 24.94,
+      "umidadeAr": 85.54,
+      "precipitacao24h": 8.4,
+      "dataHora": "2026-04-18T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 50,
+      "talhaoId": 2,
+      "umidadeSolo": 50.2,
+      "temperatura": 24.03,
+      "umidadeAr": 91.08,
+      "precipitacao24h": 11.8,
+      "dataHora": "2026-04-19T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 51,
+      "talhaoId": 2,
+      "umidadeSolo": 48.7,
+      "temperatura": 25.1,
+      "umidadeAr": 84.92,
+      "precipitacao24h": 5.6,
+      "dataHora": "2026-04-20T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 52,
+      "talhaoId": 2,
+      "umidadeSolo": 42.2,
+      "temperatura": 26.3,
+      "umidadeAr": 78.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-21T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 53,
+      "talhaoId": 2,
+      "umidadeSolo": 36.7,
+      "temperatura": 27.03,
+      "umidadeAr": 73.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-22T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 54,
+      "talhaoId": 2,
+      "umidadeSolo": 39.3,
+      "temperatura": 26.71,
+      "umidadeAr": 75.04,
+      "precipitacao24h": 6.6,
+      "dataHora": "2026-04-23T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 55,
+      "talhaoId": 2,
+      "umidadeSolo": 32.6,
+      "temperatura": 27.18,
+      "umidadeAr": 71.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-24T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 56,
+      "talhaoId": 2,
+      "umidadeSolo": 29.1,
+      "temperatura": 27.08,
+      "umidadeAr": 73.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-25T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 57,
+      "talhaoId": 2,
+      "umidadeSolo": 25.3,
+      "temperatura": 27.44,
+      "umidadeAr": 72.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-26T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 58,
+      "talhaoId": 2,
+      "umidadeSolo": 46.0,
+      "temperatura": 27.16,
+      "umidadeAr": 73.79,
+      "precipitacao24h": 27.8,
+      "dataHora": "2026-04-27T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 59,
+      "talhaoId": 2,
+      "umidadeSolo": 57.7,
+      "temperatura": 24.72,
+      "umidadeAr": 84.17,
+      "precipitacao24h": 19.2,
+      "dataHora": "2026-04-28T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 60,
+      "talhaoId": 2,
+      "umidadeSolo": 48.3,
+      "temperatura": 26.35,
+      "umidadeAr": 78.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-29T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 61,
+      "talhaoId": 2,
+      "umidadeSolo": 40.1,
+      "temperatura": 27.47,
+      "umidadeAr": 72.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-04-30T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 62,
+      "talhaoId": 2,
+      "umidadeSolo": 35.5,
+      "temperatura": 27.52,
+      "umidadeAr": 69.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-01T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 63,
+      "talhaoId": 2,
+      "umidadeSolo": 31.9,
+      "temperatura": 27.29,
+      "umidadeAr": 63.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-02T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 64,
+      "talhaoId": 2,
+      "umidadeSolo": 29.0,
+      "temperatura": 27.22,
+      "umidadeAr": 60.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-03T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 65,
+      "talhaoId": 2,
+      "umidadeSolo": 23.4,
+      "temperatura": 27.35,
+      "umidadeAr": 60.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-04T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 66,
+      "talhaoId": 2,
+      "umidadeSolo": 19.8,
+      "temperatura": 27.47,
+      "umidadeAr": 65.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-05T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 67,
+      "talhaoId": 2,
+      "umidadeSolo": 19.3,
+      "temperatura": 27.21,
+      "umidadeAr": 61.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-06T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 68,
+      "talhaoId": 2,
+      "umidadeSolo": 19.3,
+      "temperatura": 26.7,
+      "umidadeAr": 61.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-07T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 69,
+      "talhaoId": 2,
+      "umidadeSolo": 18.6,
+      "temperatura": 27.24,
+      "umidadeAr": 66.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-08T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 70,
+      "talhaoId": 2,
+      "umidadeSolo": 18.4,
+      "temperatura": 27.57,
+      "umidadeAr": 64.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-09T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 71,
+      "talhaoId": 2,
+      "umidadeSolo": 21.6,
+      "temperatura": 22.46,
+      "umidadeAr": 76.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-10T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 72,
+      "talhaoId": 2,
+      "umidadeSolo": 22.1,
+      "temperatura": 21.33,
+      "umidadeAr": 72.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-11T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 73,
+      "talhaoId": 2,
+      "umidadeSolo": 22.1,
+      "temperatura": 23.65,
+      "umidadeAr": 67.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-12T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 74,
+      "talhaoId": 2,
+      "umidadeSolo": 20.9,
+      "temperatura": 26.35,
+      "umidadeAr": 64.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-13T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 75,
+      "talhaoId": 2,
+      "umidadeSolo": 20.4,
+      "temperatura": 27.23,
+      "umidadeAr": 68.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-14T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 76,
+      "talhaoId": 2,
+      "umidadeSolo": 20.1,
+      "temperatura": 27.52,
+      "umidadeAr": 67.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-15T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 77,
+      "talhaoId": 2,
+      "umidadeSolo": 20.9,
+      "temperatura": 27.02,
+      "umidadeAr": 71.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-16T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 78,
+      "talhaoId": 2,
+      "umidadeSolo": 46.3,
+      "temperatura": 25.79,
+      "umidadeAr": 76.83,
+      "precipitacao24h": 30.2,
+      "dataHora": "2026-05-17T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 79,
+      "talhaoId": 2,
+      "umidadeSolo": 41.2,
+      "temperatura": 25.08,
+      "umidadeAr": 78.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-18T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 80,
+      "talhaoId": 2,
+      "umidadeSolo": 37.4,
+      "temperatura": 21.68,
+      "umidadeAr": 80.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-19T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 81,
+      "talhaoId": 2,
+      "umidadeSolo": 34.7,
+      "temperatura": 22.14,
+      "umidadeAr": 81.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-20T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 82,
+      "talhaoId": 2,
+      "umidadeSolo": 32.5,
+      "temperatura": 23.16,
+      "umidadeAr": 78.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-21T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 83,
+      "talhaoId": 2,
+      "umidadeSolo": 31.0,
+      "temperatura": 22.63,
+      "umidadeAr": 77.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-22T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 84,
+      "talhaoId": 2,
+      "umidadeSolo": 29.8,
+      "temperatura": 23.23,
+      "umidadeAr": 75.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-23T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 85,
+      "talhaoId": 2,
+      "umidadeSolo": 25.1,
+      "temperatura": 24.63,
+      "umidadeAr": 68.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-24T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 86,
+      "talhaoId": 2,
+      "umidadeSolo": 23.6,
+      "temperatura": 25.75,
+      "umidadeAr": 61.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-25T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 87,
+      "talhaoId": 2,
+      "umidadeSolo": 21.5,
+      "temperatura": 26.98,
+      "umidadeAr": 58.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-26T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 88,
+      "talhaoId": 2,
+      "umidadeSolo": 20.8,
+      "temperatura": 26.62,
+      "umidadeAr": 58.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-27T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 89,
+      "talhaoId": 2,
+      "umidadeSolo": 20.0,
+      "temperatura": 26.61,
+      "umidadeAr": 57.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-28T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 90,
+      "talhaoId": 2,
+      "umidadeSolo": 20.2,
+      "temperatura": 25.71,
+      "umidadeAr": 61.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-29T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 91,
+      "talhaoId": 2,
+      "umidadeSolo": 19.2,
+      "temperatura": 26.09,
+      "umidadeAr": 60.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-30T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 92,
+      "talhaoId": 2,
+      "umidadeSolo": 18.6,
+      "temperatura": 26.27,
+      "umidadeAr": 58.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-05-31T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 93,
+      "talhaoId": 2,
+      "umidadeSolo": 18.3,
+      "temperatura": 26.24,
+      "umidadeAr": 54.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-01T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 94,
+      "talhaoId": 2,
+      "umidadeSolo": 18.3,
+      "temperatura": 26.0,
+      "umidadeAr": 53.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-02T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 95,
+      "talhaoId": 2,
+      "umidadeSolo": 18.4,
+      "temperatura": 25.73,
+      "umidadeAr": 53.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-03T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 96,
+      "talhaoId": 2,
+      "umidadeSolo": 18.0,
+      "temperatura": 26.1,
+      "umidadeAr": 57.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-04T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 97,
+      "talhaoId": 2,
+      "umidadeSolo": 17.7,
+      "temperatura": 26.02,
+      "umidadeAr": 52.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-05T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 98,
+      "talhaoId": 2,
+      "umidadeSolo": 17.9,
+      "temperatura": 25.36,
+      "umidadeAr": 50.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-06T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 99,
+      "talhaoId": 2,
+      "umidadeSolo": 17.7,
+      "temperatura": 25.3,
+      "umidadeAr": 51.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-07T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 100,
+      "talhaoId": 2,
+      "umidadeSolo": 16.5,
+      "temperatura": 26.33,
+      "umidadeAr": 52.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-08T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 101,
+      "talhaoId": 2,
+      "umidadeSolo": 16.9,
+      "temperatura": 26.06,
+      "umidadeAr": 55.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-09T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 102,
+      "talhaoId": 2,
+      "umidadeSolo": 17.1,
+      "temperatura": 26.17,
+      "umidadeAr": 59.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-10T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 103,
+      "talhaoId": 2,
+      "umidadeSolo": 17.8,
+      "temperatura": 25.92,
+      "umidadeAr": 69.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-11T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 104,
+      "talhaoId": 2,
+      "umidadeSolo": 16.9,
+      "temperatura": 27.41,
+      "umidadeAr": 66.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-12T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 105,
+      "talhaoId": 2,
+      "umidadeSolo": 16.8,
+      "temperatura": 28.11,
+      "umidadeAr": 64.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-13T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 106,
+      "talhaoId": 2,
+      "umidadeSolo": 16.6,
+      "temperatura": 28.68,
+      "umidadeAr": 59.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-14T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 107,
+      "talhaoId": 2,
+      "umidadeSolo": 17.6,
+      "temperatura": 28.15,
+      "umidadeAr": 61.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-15T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 108,
+      "talhaoId": 2,
+      "umidadeSolo": 20.6,
+      "temperatura": 25.96,
+      "umidadeAr": 71.75,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-06-16T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 109,
+      "talhaoId": 2,
+      "umidadeSolo": 20.3,
+      "temperatura": 26.5,
+      "umidadeAr": 67.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-17T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 110,
+      "talhaoId": 2,
+      "umidadeSolo": 19.5,
+      "temperatura": 26.95,
+      "umidadeAr": 61.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-18T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 111,
+      "talhaoId": 2,
+      "umidadeSolo": 19.1,
+      "temperatura": 27.13,
+      "umidadeAr": 61.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-19T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 112,
+      "talhaoId": 2,
+      "umidadeSolo": 31.2,
+      "temperatura": 24.65,
+      "umidadeAr": 77.38,
+      "precipitacao24h": 11.8,
+      "dataHora": "2026-06-20T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 113,
+      "talhaoId": 2,
+      "umidadeSolo": 28.5,
+      "temperatura": 25.91,
+      "umidadeAr": 72.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-21T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 114,
+      "talhaoId": 2,
+      "umidadeSolo": 32.6,
+      "temperatura": 26.54,
+      "umidadeAr": 68.75,
+      "precipitacao24h": 7.8,
+      "dataHora": "2026-06-22T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 115,
+      "talhaoId": 2,
+      "umidadeSolo": 37.6,
+      "temperatura": 25.72,
+      "umidadeAr": 76.92,
+      "precipitacao24h": 8.6,
+      "dataHora": "2026-06-23T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 116,
+      "talhaoId": 2,
+      "umidadeSolo": 34.9,
+      "temperatura": 21.17,
+      "umidadeAr": 76.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-24T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 117,
+      "talhaoId": 2,
+      "umidadeSolo": 32.3,
+      "temperatura": 22.09,
+      "umidadeAr": 70.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-25T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 118,
+      "talhaoId": 2,
+      "umidadeSolo": 30.4,
+      "temperatura": 24.62,
+      "umidadeAr": 67.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-26T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 119,
+      "talhaoId": 2,
+      "umidadeSolo": 25.4,
+      "temperatura": 26.17,
+      "umidadeAr": 55.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-27T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 120,
+      "talhaoId": 2,
+      "umidadeSolo": 23.0,
+      "temperatura": 27.0,
+      "umidadeAr": 57.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-28T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 121,
+      "talhaoId": 2,
+      "umidadeSolo": 20.9,
+      "temperatura": 27.15,
+      "umidadeAr": 57.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-29T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 122,
+      "talhaoId": 2,
+      "umidadeSolo": 19.3,
+      "temperatura": 26.56,
+      "umidadeAr": 54.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-30T12:00",
+      "fonte": "INMET A904 (Sorriso/MT) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 123,
+      "talhaoId": 3,
+      "umidadeSolo": 16.1,
+      "temperatura": 23.57,
+      "umidadeAr": 41.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 124,
+      "talhaoId": 3,
+      "umidadeSolo": 15.1,
+      "temperatura": 23.4,
+      "umidadeAr": 38.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 125,
+      "talhaoId": 3,
+      "umidadeSolo": 14.8,
+      "temperatura": 22.59,
+      "umidadeAr": 40.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 126,
+      "talhaoId": 3,
+      "umidadeSolo": 15.0,
+      "temperatura": 23.02,
+      "umidadeAr": 42.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 127,
+      "talhaoId": 3,
+      "umidadeSolo": 15.0,
+      "temperatura": 23.91,
+      "umidadeAr": 39.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 128,
+      "talhaoId": 3,
+      "umidadeSolo": 14.5,
+      "temperatura": 24.76,
+      "umidadeAr": 41.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 129,
+      "talhaoId": 3,
+      "umidadeSolo": 13.0,
+      "temperatura": 26.01,
+      "umidadeAr": 36.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 130,
+      "talhaoId": 3,
+      "umidadeSolo": 12.4,
+      "temperatura": 26.5,
+      "umidadeAr": 38.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 131,
+      "talhaoId": 3,
+      "umidadeSolo": 10.8,
+      "temperatura": 27.9,
+      "umidadeAr": 33.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 132,
+      "talhaoId": 3,
+      "umidadeSolo": 11.2,
+      "temperatura": 27.32,
+      "umidadeAr": 37.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 133,
+      "talhaoId": 3,
+      "umidadeSolo": 11.6,
+      "temperatura": 26.83,
+      "umidadeAr": 40.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 134,
+      "talhaoId": 3,
+      "umidadeSolo": 12.2,
+      "temperatura": 25.92,
+      "umidadeAr": 30.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 135,
+      "talhaoId": 3,
+      "umidadeSolo": 11.6,
+      "temperatura": 26.12,
+      "umidadeAr": 31.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 136,
+      "talhaoId": 3,
+      "umidadeSolo": 10.6,
+      "temperatura": 26.71,
+      "umidadeAr": 28.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 137,
+      "talhaoId": 3,
+      "umidadeSolo": 10.7,
+      "temperatura": 26.28,
+      "umidadeAr": 30.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 138,
+      "talhaoId": 3,
+      "umidadeSolo": 9.7,
+      "temperatura": 27.06,
+      "umidadeAr": 27.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 139,
+      "talhaoId": 3,
+      "umidadeSolo": 11.1,
+      "temperatura": 25.61,
+      "umidadeAr": 36.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 140,
+      "talhaoId": 3,
+      "umidadeSolo": 11.3,
+      "temperatura": 25.35,
+      "umidadeAr": 39.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 141,
+      "talhaoId": 3,
+      "umidadeSolo": 10.8,
+      "temperatura": 26.07,
+      "umidadeAr": 36.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 142,
+      "talhaoId": 3,
+      "umidadeSolo": 11.3,
+      "temperatura": 25.82,
+      "umidadeAr": 36.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 143,
+      "talhaoId": 3,
+      "umidadeSolo": 13.3,
+      "temperatura": 23.34,
+      "umidadeAr": 57.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 144,
+      "talhaoId": 3,
+      "umidadeSolo": 14.0,
+      "temperatura": 20.69,
+      "umidadeAr": 44.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 145,
+      "talhaoId": 3,
+      "umidadeSolo": 14.4,
+      "temperatura": 22.6,
+      "umidadeAr": 37.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 146,
+      "talhaoId": 3,
+      "umidadeSolo": 14.3,
+      "temperatura": 23.58,
+      "umidadeAr": 35.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 147,
+      "talhaoId": 3,
+      "umidadeSolo": 13.2,
+      "temperatura": 25.86,
+      "umidadeAr": 33.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 148,
+      "talhaoId": 3,
+      "umidadeSolo": 14.7,
+      "temperatura": 22.93,
+      "umidadeAr": 50.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 149,
+      "talhaoId": 3,
+      "umidadeSolo": 15.6,
+      "temperatura": 24.02,
+      "umidadeAr": 57.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 150,
+      "talhaoId": 3,
+      "umidadeSolo": 11.3,
+      "temperatura": 28.43,
+      "umidadeAr": 36.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 151,
+      "talhaoId": 3,
+      "umidadeSolo": 10.2,
+      "temperatura": 28.95,
+      "umidadeAr": 32.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 152,
+      "talhaoId": 3,
+      "umidadeSolo": 10.5,
+      "temperatura": 28.53,
+      "umidadeAr": 34.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 153,
+      "talhaoId": 3,
+      "umidadeSolo": 8.3,
+      "temperatura": 30.45,
+      "umidadeAr": 28.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-31T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 154,
+      "talhaoId": 3,
+      "umidadeSolo": 35.1,
+      "temperatura": 25.37,
+      "umidadeAr": 59.12,
+      "precipitacao24h": 25.8,
+      "dataHora": "2026-09-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 155,
+      "talhaoId": 3,
+      "umidadeSolo": 37.8,
+      "temperatura": 22.16,
+      "umidadeAr": 75.67,
+      "precipitacao24h": 8.0,
+      "dataHora": "2026-09-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 156,
+      "talhaoId": 3,
+      "umidadeSolo": 31.9,
+      "temperatura": 24.77,
+      "umidadeAr": 47.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 157,
+      "talhaoId": 3,
+      "umidadeSolo": 24.7,
+      "temperatura": 28.05,
+      "umidadeAr": 35.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 158,
+      "talhaoId": 3,
+      "umidadeSolo": 25.2,
+      "temperatura": 26.55,
+      "umidadeAr": 57.58,
+      "precipitacao24h": 1.2,
+      "dataHora": "2026-09-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 159,
+      "talhaoId": 3,
+      "umidadeSolo": 31.6,
+      "temperatura": 22.24,
+      "umidadeAr": 81.54,
+      "precipitacao24h": 6.8,
+      "dataHora": "2026-09-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 160,
+      "talhaoId": 3,
+      "umidadeSolo": 30.9,
+      "temperatura": 18.02,
+      "umidadeAr": 88.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 161,
+      "talhaoId": 3,
+      "umidadeSolo": 33.8,
+      "temperatura": 21.44,
+      "umidadeAr": 80.25,
+      "precipitacao24h": 9.0,
+      "dataHora": "2026-09-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 162,
+      "talhaoId": 3,
+      "umidadeSolo": 30.1,
+      "temperatura": 24.72,
+      "umidadeAr": 69.25,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-09-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 163,
+      "talhaoId": 3,
+      "umidadeSolo": 26.2,
+      "temperatura": 27.06,
+      "umidadeAr": 55.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 164,
+      "talhaoId": 3,
+      "umidadeSolo": 23.3,
+      "temperatura": 28.7,
+      "umidadeAr": 42.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 165,
+      "talhaoId": 3,
+      "umidadeSolo": 24.7,
+      "temperatura": 25.72,
+      "umidadeAr": 49.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 166,
+      "talhaoId": 3,
+      "umidadeSolo": 22.9,
+      "temperatura": 23.83,
+      "umidadeAr": 61.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 167,
+      "talhaoId": 3,
+      "umidadeSolo": 21.2,
+      "temperatura": 24.33,
+      "umidadeAr": 59.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 168,
+      "talhaoId": 3,
+      "umidadeSolo": 19.3,
+      "temperatura": 23.53,
+      "umidadeAr": 62.29,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-09-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 169,
+      "talhaoId": 3,
+      "umidadeSolo": 18.8,
+      "temperatura": 23.85,
+      "umidadeAr": 60.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 170,
+      "talhaoId": 3,
+      "umidadeSolo": 16.5,
+      "temperatura": 26.88,
+      "umidadeAr": 46.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 171,
+      "talhaoId": 3,
+      "umidadeSolo": 16.4,
+      "temperatura": 27.18,
+      "umidadeAr": 46.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 172,
+      "talhaoId": 3,
+      "umidadeSolo": 15.6,
+      "temperatura": 27.58,
+      "umidadeAr": 40.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 173,
+      "talhaoId": 3,
+      "umidadeSolo": 15.2,
+      "temperatura": 27.3,
+      "umidadeAr": 44.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 174,
+      "talhaoId": 3,
+      "umidadeSolo": 12.2,
+      "temperatura": 29.13,
+      "umidadeAr": 32.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 175,
+      "talhaoId": 3,
+      "umidadeSolo": 22.1,
+      "temperatura": 23.44,
+      "umidadeAr": 63.58,
+      "precipitacao24h": 7.2,
+      "dataHora": "2026-09-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 176,
+      "talhaoId": 3,
+      "umidadeSolo": 21.8,
+      "temperatura": 23.07,
+      "umidadeAr": 73.12,
+      "precipitacao24h": 0.8,
+      "dataHora": "2026-09-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 177,
+      "talhaoId": 3,
+      "umidadeSolo": 23.9,
+      "temperatura": 23.99,
+      "umidadeAr": 71.25,
+      "precipitacao24h": 2.8,
+      "dataHora": "2026-09-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 178,
+      "talhaoId": 3,
+      "umidadeSolo": 28.6,
+      "temperatura": 25.6,
+      "umidadeAr": 62.54,
+      "precipitacao24h": 7.6,
+      "dataHora": "2026-09-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 179,
+      "talhaoId": 3,
+      "umidadeSolo": 24.3,
+      "temperatura": 27.83,
+      "umidadeAr": 55.42,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 180,
+      "talhaoId": 3,
+      "umidadeSolo": 21.1,
+      "temperatura": 29.25,
+      "umidadeAr": 47.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 181,
+      "talhaoId": 3,
+      "umidadeSolo": 20.0,
+      "temperatura": 29.31,
+      "umidadeAr": 43.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 182,
+      "talhaoId": 3,
+      "umidadeSolo": 26.0,
+      "temperatura": 24.59,
+      "umidadeAr": 63.96,
+      "precipitacao24h": 4.4,
+      "dataHora": "2026-09-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 183,
+      "talhaoId": 3,
+      "umidadeSolo": 22.9,
+      "temperatura": 25.79,
+      "umidadeAr": 56.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 184,
+      "talhaoId": 3,
+      "umidadeSolo": 74.6,
+      "temperatura": 24.35,
+      "umidadeAr": 67.38,
+      "precipitacao24h": 65.6,
+      "dataHora": "2026-10-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 185,
+      "talhaoId": 3,
+      "umidadeSolo": 74.6,
+      "temperatura": 20.65,
+      "umidadeAr": 89.29,
+      "precipitacao24h": 17.0,
+      "dataHora": "2026-10-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 186,
+      "talhaoId": 3,
+      "umidadeSolo": 61.9,
+      "temperatura": 23.45,
+      "umidadeAr": 75.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 187,
+      "talhaoId": 3,
+      "umidadeSolo": 68.3,
+      "temperatura": 22.66,
+      "umidadeAr": 74.25,
+      "precipitacao24h": 19.4,
+      "dataHora": "2026-10-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 188,
+      "talhaoId": 3,
+      "umidadeSolo": 69.1,
+      "temperatura": 19.91,
+      "umidadeAr": 91.88,
+      "precipitacao24h": 12.8,
+      "dataHora": "2026-10-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 189,
+      "talhaoId": 3,
+      "umidadeSolo": 62.2,
+      "temperatura": 21.2,
+      "umidadeAr": 86.29,
+      "precipitacao24h": 4.8,
+      "dataHora": "2026-10-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 190,
+      "talhaoId": 3,
+      "umidadeSolo": 56.6,
+      "temperatura": 23.65,
+      "umidadeAr": 77.04,
+      "precipitacao24h": 3.4,
+      "dataHora": "2026-10-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 191,
+      "talhaoId": 3,
+      "umidadeSolo": 39.3,
+      "temperatura": 27.04,
+      "umidadeAr": 53.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 192,
+      "talhaoId": 3,
+      "umidadeSolo": 30.3,
+      "temperatura": 28.27,
+      "umidadeAr": 42.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 193,
+      "talhaoId": 3,
+      "umidadeSolo": 30.6,
+      "temperatura": 24.89,
+      "umidadeAr": 66.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 194,
+      "talhaoId": 3,
+      "umidadeSolo": 26.5,
+      "temperatura": 24.59,
+      "umidadeAr": 62.75,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-10-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 195,
+      "talhaoId": 3,
+      "umidadeSolo": 28.9,
+      "temperatura": 22.93,
+      "umidadeAr": 75.04,
+      "precipitacao24h": 6.8,
+      "dataHora": "2026-10-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 196,
+      "talhaoId": 3,
+      "umidadeSolo": 25.1,
+      "temperatura": 25.54,
+      "umidadeAr": 64.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 197,
+      "talhaoId": 3,
+      "umidadeSolo": 54.2,
+      "temperatura": 23.93,
+      "umidadeAr": 76.42,
+      "precipitacao24h": 37.6,
+      "dataHora": "2026-10-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 198,
+      "talhaoId": 3,
+      "umidadeSolo": 47.4,
+      "temperatura": 22.68,
+      "umidadeAr": 80.92,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-10-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 199,
+      "talhaoId": 3,
+      "umidadeSolo": 42.6,
+      "temperatura": 23.0,
+      "umidadeAr": 76.04,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 200,
+      "talhaoId": 3,
+      "umidadeSolo": 39.7,
+      "temperatura": 21.82,
+      "umidadeAr": 79.92,
+      "precipitacao24h": 1.6,
+      "dataHora": "2026-10-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 201,
+      "talhaoId": 3,
+      "umidadeSolo": 35.9,
+      "temperatura": 21.58,
+      "umidadeAr": 65.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 202,
+      "talhaoId": 3,
+      "umidadeSolo": 31.4,
+      "temperatura": 22.86,
+      "umidadeAr": 54.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 203,
+      "talhaoId": 3,
+      "umidadeSolo": 28.3,
+      "temperatura": 25.26,
+      "umidadeAr": 46.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 204,
+      "talhaoId": 3,
+      "umidadeSolo": 19.0,
+      "temperatura": 27.57,
+      "umidadeAr": 42.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 205,
+      "talhaoId": 3,
+      "umidadeSolo": 20.2,
+      "temperatura": 25.65,
+      "umidadeAr": 59.92,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-10-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 206,
+      "talhaoId": 3,
+      "umidadeSolo": 22.4,
+      "temperatura": 24.03,
+      "umidadeAr": 76.0,
+      "precipitacao24h": 2.2,
+      "dataHora": "2026-10-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 207,
+      "talhaoId": 3,
+      "umidadeSolo": 19.5,
+      "temperatura": 26.52,
+      "umidadeAr": 64.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 208,
+      "talhaoId": 3,
+      "umidadeSolo": 19.1,
+      "temperatura": 26.88,
+      "umidadeAr": 63.67,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-10-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 209,
+      "talhaoId": 3,
+      "umidadeSolo": 23.1,
+      "temperatura": 22.05,
+      "umidadeAr": 79.71,
+      "precipitacao24h": 1.8,
+      "dataHora": "2026-10-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 210,
+      "talhaoId": 3,
+      "umidadeSolo": 25.7,
+      "temperatura": 23.61,
+      "umidadeAr": 69.67,
+      "precipitacao24h": 2.8,
+      "dataHora": "2026-10-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 211,
+      "talhaoId": 3,
+      "umidadeSolo": 39.0,
+      "temperatura": 21.92,
+      "umidadeAr": 82.88,
+      "precipitacao24h": 15.8,
+      "dataHora": "2026-10-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 212,
+      "talhaoId": 3,
+      "umidadeSolo": 40.6,
+      "temperatura": 22.16,
+      "umidadeAr": 85.79,
+      "precipitacao24h": 5.6,
+      "dataHora": "2026-10-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 213,
+      "talhaoId": 3,
+      "umidadeSolo": 42.0,
+      "temperatura": 23.55,
+      "umidadeAr": 80.58,
+      "precipitacao24h": 6.8,
+      "dataHora": "2026-10-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 214,
+      "talhaoId": 3,
+      "umidadeSolo": 92.9,
+      "temperatura": 21.8,
+      "umidadeAr": 89.3,
+      "precipitacao24h": 67.8,
+      "dataHora": "2026-10-31T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 215,
+      "talhaoId": 4,
+      "umidadeSolo": 21.6,
+      "temperatura": 20.12,
+      "umidadeAr": 60.42,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 216,
+      "talhaoId": 4,
+      "umidadeSolo": 21.3,
+      "temperatura": 18.88,
+      "umidadeAr": 58.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 217,
+      "talhaoId": 4,
+      "umidadeSolo": 21.1,
+      "temperatura": 18.17,
+      "umidadeAr": 59.61,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 218,
+      "talhaoId": 4,
+      "umidadeSolo": 20.8,
+      "temperatura": 20.32,
+      "umidadeAr": 58.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 219,
+      "talhaoId": 4,
+      "umidadeSolo": 20.3,
+      "temperatura": 19.8,
+      "umidadeAr": 58.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 220,
+      "talhaoId": 4,
+      "umidadeSolo": 20.1,
+      "temperatura": 18.29,
+      "umidadeAr": 60.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 221,
+      "talhaoId": 4,
+      "umidadeSolo": 19.6,
+      "temperatura": 18.92,
+      "umidadeAr": 55.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 222,
+      "talhaoId": 4,
+      "umidadeSolo": 19.2,
+      "temperatura": 20.15,
+      "umidadeAr": 52.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 223,
+      "talhaoId": 4,
+      "umidadeSolo": 19.1,
+      "temperatura": 20.51,
+      "umidadeAr": 53.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 224,
+      "talhaoId": 4,
+      "umidadeSolo": 18.7,
+      "temperatura": 21.82,
+      "umidadeAr": 52.21,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 225,
+      "talhaoId": 4,
+      "umidadeSolo": 19.0,
+      "temperatura": 21.32,
+      "umidadeAr": 64.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 226,
+      "talhaoId": 4,
+      "umidadeSolo": 19.6,
+      "temperatura": 22.75,
+      "umidadeAr": 67.71,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-06-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 227,
+      "talhaoId": 4,
+      "umidadeSolo": 21.1,
+      "temperatura": 19.24,
+      "umidadeAr": 85.79,
+      "precipitacao24h": 0.6,
+      "dataHora": "2026-06-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 228,
+      "talhaoId": 4,
+      "umidadeSolo": 22.1,
+      "temperatura": 20.55,
+      "umidadeAr": 82.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 229,
+      "talhaoId": 4,
+      "umidadeSolo": 23.2,
+      "temperatura": 22.1,
+      "umidadeAr": 75.79,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-06-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 230,
+      "talhaoId": 4,
+      "umidadeSolo": 24.4,
+      "temperatura": 20.17,
+      "umidadeAr": 84.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 231,
+      "talhaoId": 4,
+      "umidadeSolo": 25.2,
+      "temperatura": 19.72,
+      "umidadeAr": 73.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 232,
+      "talhaoId": 4,
+      "umidadeSolo": 25.0,
+      "temperatura": 19.81,
+      "umidadeAr": 60.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 233,
+      "talhaoId": 4,
+      "umidadeSolo": 24.5,
+      "temperatura": 21.99,
+      "umidadeAr": 57.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 234,
+      "talhaoId": 4,
+      "umidadeSolo": 23.7,
+      "temperatura": 20.92,
+      "umidadeAr": 71.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 235,
+      "talhaoId": 4,
+      "umidadeSolo": 23.6,
+      "temperatura": 19.98,
+      "umidadeAr": 80.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 236,
+      "talhaoId": 4,
+      "umidadeSolo": 23.1,
+      "temperatura": 22.71,
+      "umidadeAr": 64.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 237,
+      "talhaoId": 4,
+      "umidadeSolo": 22.9,
+      "temperatura": 20.95,
+      "umidadeAr": 79.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 238,
+      "talhaoId": 4,
+      "umidadeSolo": 26.5,
+      "temperatura": 14.49,
+      "umidadeAr": 94.17,
+      "precipitacao24h": 3.4,
+      "dataHora": "2026-06-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 239,
+      "talhaoId": 4,
+      "umidadeSolo": 27.1,
+      "temperatura": 15.33,
+      "umidadeAr": 88.5,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-06-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 240,
+      "talhaoId": 4,
+      "umidadeSolo": 27.6,
+      "temperatura": 19.27,
+      "umidadeAr": 77.46,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-06-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 241,
+      "talhaoId": 4,
+      "umidadeSolo": 26.8,
+      "temperatura": 21.93,
+      "umidadeAr": 63.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 242,
+      "talhaoId": 4,
+      "umidadeSolo": 25.6,
+      "temperatura": 22.75,
+      "umidadeAr": 60.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 243,
+      "talhaoId": 4,
+      "umidadeSolo": 25.2,
+      "temperatura": 22.3,
+      "umidadeAr": 60.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 244,
+      "talhaoId": 4,
+      "umidadeSolo": 24.1,
+      "temperatura": 21.91,
+      "umidadeAr": 58.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-06-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 245,
+      "talhaoId": 4,
+      "umidadeSolo": 21.9,
+      "temperatura": 22.0,
+      "umidadeAr": 52.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 246,
+      "talhaoId": 4,
+      "umidadeSolo": 20.2,
+      "temperatura": 21.15,
+      "umidadeAr": 50.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 247,
+      "talhaoId": 4,
+      "umidadeSolo": 19.2,
+      "temperatura": 20.94,
+      "umidadeAr": 55.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 248,
+      "talhaoId": 4,
+      "umidadeSolo": 19.3,
+      "temperatura": 19.85,
+      "umidadeAr": 66.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 249,
+      "talhaoId": 4,
+      "umidadeSolo": 19.4,
+      "temperatura": 20.61,
+      "umidadeAr": 61.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 250,
+      "talhaoId": 4,
+      "umidadeSolo": 19.1,
+      "temperatura": 21.05,
+      "umidadeAr": 55.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 251,
+      "talhaoId": 4,
+      "umidadeSolo": 19.3,
+      "temperatura": 20.57,
+      "umidadeAr": 61.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 252,
+      "talhaoId": 4,
+      "umidadeSolo": 19.9,
+      "temperatura": 20.45,
+      "umidadeAr": 67.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 253,
+      "talhaoId": 4,
+      "umidadeSolo": 20.2,
+      "temperatura": 22.24,
+      "umidadeAr": 57.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 254,
+      "talhaoId": 4,
+      "umidadeSolo": 20.0,
+      "temperatura": 22.8,
+      "umidadeAr": 50.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 255,
+      "talhaoId": 4,
+      "umidadeSolo": 19.2,
+      "temperatura": 22.85,
+      "umidadeAr": 46.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 256,
+      "talhaoId": 4,
+      "umidadeSolo": 19.0,
+      "temperatura": 22.79,
+      "umidadeAr": 56.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 257,
+      "talhaoId": 4,
+      "umidadeSolo": 19.7,
+      "temperatura": 20.31,
+      "umidadeAr": 72.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 258,
+      "talhaoId": 4,
+      "umidadeSolo": 19.5,
+      "temperatura": 17.84,
+      "umidadeAr": 56.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 259,
+      "talhaoId": 4,
+      "umidadeSolo": 18.6,
+      "temperatura": 20.84,
+      "umidadeAr": 46.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 260,
+      "talhaoId": 4,
+      "umidadeSolo": 18.5,
+      "temperatura": 22.6,
+      "umidadeAr": 55.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 261,
+      "talhaoId": 4,
+      "umidadeSolo": 18.5,
+      "temperatura": 21.79,
+      "umidadeAr": 48.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 262,
+      "talhaoId": 4,
+      "umidadeSolo": 18.4,
+      "temperatura": 20.27,
+      "umidadeAr": 46.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 263,
+      "talhaoId": 4,
+      "umidadeSolo": 17.8,
+      "temperatura": 21.9,
+      "umidadeAr": 40.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 264,
+      "talhaoId": 4,
+      "umidadeSolo": 16.5,
+      "temperatura": 22.49,
+      "umidadeAr": 44.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 265,
+      "talhaoId": 4,
+      "umidadeSolo": 15.9,
+      "temperatura": 22.97,
+      "umidadeAr": 40.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 266,
+      "talhaoId": 4,
+      "umidadeSolo": 15.5,
+      "temperatura": 24.0,
+      "umidadeAr": 38.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 267,
+      "talhaoId": 4,
+      "umidadeSolo": 15.4,
+      "temperatura": 23.48,
+      "umidadeAr": 51.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 268,
+      "talhaoId": 4,
+      "umidadeSolo": 15.6,
+      "temperatura": 24.5,
+      "umidadeAr": 54.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 269,
+      "talhaoId": 4,
+      "umidadeSolo": 19.9,
+      "temperatura": 21.9,
+      "umidadeAr": 61.33,
+      "precipitacao24h": 4.6,
+      "dataHora": "2026-07-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 270,
+      "talhaoId": 4,
+      "umidadeSolo": 19.9,
+      "temperatura": 22.76,
+      "umidadeAr": 61.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 271,
+      "talhaoId": 4,
+      "umidadeSolo": 19.3,
+      "temperatura": 24.09,
+      "umidadeAr": 47.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 272,
+      "talhaoId": 4,
+      "umidadeSolo": 18.3,
+      "temperatura": 25.4,
+      "umidadeAr": 37.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 273,
+      "talhaoId": 4,
+      "umidadeSolo": 17.9,
+      "temperatura": 25.5,
+      "umidadeAr": 41.21,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 274,
+      "talhaoId": 4,
+      "umidadeSolo": 18.1,
+      "temperatura": 23.12,
+      "umidadeAr": 52.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 275,
+      "talhaoId": 4,
+      "umidadeSolo": 17.6,
+      "temperatura": 23.77,
+      "umidadeAr": 47.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-07-31T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 276,
+      "talhaoId": 4,
+      "umidadeSolo": 16.1,
+      "temperatura": 23.57,
+      "umidadeAr": 41.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-01T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 277,
+      "talhaoId": 4,
+      "umidadeSolo": 15.1,
+      "temperatura": 23.4,
+      "umidadeAr": 38.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-02T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 278,
+      "talhaoId": 4,
+      "umidadeSolo": 14.8,
+      "temperatura": 22.59,
+      "umidadeAr": 40.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-03T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 279,
+      "talhaoId": 4,
+      "umidadeSolo": 15.0,
+      "temperatura": 23.02,
+      "umidadeAr": 42.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-04T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 280,
+      "talhaoId": 4,
+      "umidadeSolo": 15.0,
+      "temperatura": 23.91,
+      "umidadeAr": 39.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-05T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 281,
+      "talhaoId": 4,
+      "umidadeSolo": 14.5,
+      "temperatura": 24.76,
+      "umidadeAr": 41.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-06T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 282,
+      "talhaoId": 4,
+      "umidadeSolo": 13.0,
+      "temperatura": 26.01,
+      "umidadeAr": 36.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-07T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 283,
+      "talhaoId": 4,
+      "umidadeSolo": 12.4,
+      "temperatura": 26.5,
+      "umidadeAr": 38.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-08T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 284,
+      "talhaoId": 4,
+      "umidadeSolo": 10.8,
+      "temperatura": 27.9,
+      "umidadeAr": 33.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-09T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 285,
+      "talhaoId": 4,
+      "umidadeSolo": 11.2,
+      "temperatura": 27.32,
+      "umidadeAr": 37.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-10T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 286,
+      "talhaoId": 4,
+      "umidadeSolo": 11.6,
+      "temperatura": 26.83,
+      "umidadeAr": 40.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-11T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 287,
+      "talhaoId": 4,
+      "umidadeSolo": 12.2,
+      "temperatura": 25.92,
+      "umidadeAr": 30.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-12T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 288,
+      "talhaoId": 4,
+      "umidadeSolo": 11.6,
+      "temperatura": 26.12,
+      "umidadeAr": 31.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-13T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 289,
+      "talhaoId": 4,
+      "umidadeSolo": 10.6,
+      "temperatura": 26.71,
+      "umidadeAr": 28.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-14T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 290,
+      "talhaoId": 4,
+      "umidadeSolo": 10.7,
+      "temperatura": 26.28,
+      "umidadeAr": 30.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-15T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 291,
+      "talhaoId": 4,
+      "umidadeSolo": 9.7,
+      "temperatura": 27.06,
+      "umidadeAr": 27.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-16T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 292,
+      "talhaoId": 4,
+      "umidadeSolo": 11.1,
+      "temperatura": 25.61,
+      "umidadeAr": 36.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-17T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 293,
+      "talhaoId": 4,
+      "umidadeSolo": 11.3,
+      "temperatura": 25.35,
+      "umidadeAr": 39.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-18T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 294,
+      "talhaoId": 4,
+      "umidadeSolo": 10.8,
+      "temperatura": 26.07,
+      "umidadeAr": 36.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-19T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 295,
+      "talhaoId": 4,
+      "umidadeSolo": 11.3,
+      "temperatura": 25.82,
+      "umidadeAr": 36.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-20T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 296,
+      "talhaoId": 4,
+      "umidadeSolo": 13.3,
+      "temperatura": 23.34,
+      "umidadeAr": 57.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-21T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 297,
+      "talhaoId": 4,
+      "umidadeSolo": 14.0,
+      "temperatura": 20.69,
+      "umidadeAr": 44.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-22T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 298,
+      "talhaoId": 4,
+      "umidadeSolo": 14.4,
+      "temperatura": 22.6,
+      "umidadeAr": 37.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-23T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 299,
+      "talhaoId": 4,
+      "umidadeSolo": 14.3,
+      "temperatura": 23.58,
+      "umidadeAr": 35.67,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-24T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 300,
+      "talhaoId": 4,
+      "umidadeSolo": 13.2,
+      "temperatura": 25.86,
+      "umidadeAr": 33.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-25T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 301,
+      "talhaoId": 4,
+      "umidadeSolo": 14.7,
+      "temperatura": 22.93,
+      "umidadeAr": 50.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-26T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 302,
+      "talhaoId": 4,
+      "umidadeSolo": 15.6,
+      "temperatura": 24.02,
+      "umidadeAr": 57.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-27T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 303,
+      "talhaoId": 4,
+      "umidadeSolo": 11.3,
+      "temperatura": 28.43,
+      "umidadeAr": 36.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-28T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 304,
+      "talhaoId": 4,
+      "umidadeSolo": 10.2,
+      "temperatura": 28.95,
+      "umidadeAr": 32.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-29T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 305,
+      "talhaoId": 4,
+      "umidadeSolo": 10.5,
+      "temperatura": 28.53,
+      "umidadeAr": 34.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-30T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 306,
+      "talhaoId": 4,
+      "umidadeSolo": 8.3,
+      "temperatura": 30.45,
+      "umidadeAr": 28.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-31T12:00",
+      "fonte": "INMET A025 (Rio Verde/GO) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 307,
+      "talhaoId": 5,
+      "umidadeSolo": 22.4,
+      "temperatura": 17.7,
+      "umidadeAr": 70.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-01T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 308,
+      "talhaoId": 5,
+      "umidadeSolo": 22.1,
+      "temperatura": 16.7,
+      "umidadeAr": 68.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-02T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 309,
+      "talhaoId": 5,
+      "umidadeSolo": 22.0,
+      "temperatura": 17.39,
+      "umidadeAr": 65.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-03T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 310,
+      "talhaoId": 5,
+      "umidadeSolo": 21.8,
+      "temperatura": 18.02,
+      "umidadeAr": 62.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-04T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 311,
+      "talhaoId": 5,
+      "umidadeSolo": 21.7,
+      "temperatura": 17.97,
+      "umidadeAr": 62.21,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-05T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 312,
+      "talhaoId": 5,
+      "umidadeSolo": 21.8,
+      "temperatura": 18.75,
+      "umidadeAr": 61.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-06T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 313,
+      "talhaoId": 5,
+      "umidadeSolo": 21.1,
+      "temperatura": 21.07,
+      "umidadeAr": 53.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-07T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 314,
+      "talhaoId": 5,
+      "umidadeSolo": 20.5,
+      "temperatura": 21.12,
+      "umidadeAr": 56.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-08T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 315,
+      "talhaoId": 5,
+      "umidadeSolo": 19.9,
+      "temperatura": 21.7,
+      "umidadeAr": 56.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-09T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 316,
+      "talhaoId": 5,
+      "umidadeSolo": 19.3,
+      "temperatura": 22.13,
+      "umidadeAr": 51.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-10T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 317,
+      "talhaoId": 5,
+      "umidadeSolo": 19.3,
+      "temperatura": 21.81,
+      "umidadeAr": 62.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-11T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 318,
+      "talhaoId": 5,
+      "umidadeSolo": 19.6,
+      "temperatura": 21.04,
+      "umidadeAr": 67.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-12T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 319,
+      "talhaoId": 5,
+      "umidadeSolo": 19.5,
+      "temperatura": 20.59,
+      "umidadeAr": 61.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-13T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 320,
+      "talhaoId": 5,
+      "umidadeSolo": 19.7,
+      "temperatura": 20.29,
+      "umidadeAr": 56.92,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-14T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 321,
+      "talhaoId": 5,
+      "umidadeSolo": 19.7,
+      "temperatura": 20.08,
+      "umidadeAr": 56.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-15T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 322,
+      "talhaoId": 5,
+      "umidadeSolo": 19.9,
+      "temperatura": 20.72,
+      "umidadeAr": 61.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-16T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 323,
+      "talhaoId": 5,
+      "umidadeSolo": 20.4,
+      "temperatura": 20.86,
+      "umidadeAr": 63.88,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-17T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 324,
+      "talhaoId": 5,
+      "umidadeSolo": 20.5,
+      "temperatura": 19.31,
+      "umidadeAr": 65.42,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-18T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 325,
+      "talhaoId": 5,
+      "umidadeSolo": 20.2,
+      "temperatura": 19.33,
+      "umidadeAr": 60.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-19T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 326,
+      "talhaoId": 5,
+      "umidadeSolo": 19.7,
+      "temperatura": 20.33,
+      "umidadeAr": 49.38,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-20T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 327,
+      "talhaoId": 5,
+      "umidadeSolo": 19.6,
+      "temperatura": 20.62,
+      "umidadeAr": 55.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-21T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 328,
+      "talhaoId": 5,
+      "umidadeSolo": 19.6,
+      "temperatura": 19.73,
+      "umidadeAr": 54.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-22T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 329,
+      "talhaoId": 5,
+      "umidadeSolo": 19.1,
+      "temperatura": 20.11,
+      "umidadeAr": 48.75,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-23T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 330,
+      "talhaoId": 5,
+      "umidadeSolo": 18.6,
+      "temperatura": 20.73,
+      "umidadeAr": 52.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-24T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 331,
+      "talhaoId": 5,
+      "umidadeSolo": 18.4,
+      "temperatura": 20.84,
+      "umidadeAr": 61.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-25T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 332,
+      "talhaoId": 5,
+      "umidadeSolo": 19.0,
+      "temperatura": 20.07,
+      "umidadeAr": 67.5,
+      "precipitacao24h": 0.4,
+      "dataHora": "2026-08-26T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 333,
+      "talhaoId": 5,
+      "umidadeSolo": 26.4,
+      "temperatura": 19.32,
+      "umidadeAr": 77.71,
+      "precipitacao24h": 7.8,
+      "dataHora": "2026-08-27T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 334,
+      "talhaoId": 5,
+      "umidadeSolo": 25.4,
+      "temperatura": 21.77,
+      "umidadeAr": 68.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-28T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 335,
+      "talhaoId": 5,
+      "umidadeSolo": 24.5,
+      "temperatura": 23.25,
+      "umidadeAr": 62.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-29T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 336,
+      "talhaoId": 5,
+      "umidadeSolo": 24.0,
+      "temperatura": 23.83,
+      "umidadeAr": 58.12,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-30T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 337,
+      "talhaoId": 5,
+      "umidadeSolo": 22.0,
+      "temperatura": 25.92,
+      "umidadeAr": 44.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-08-31T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 338,
+      "talhaoId": 5,
+      "umidadeSolo": 26.2,
+      "temperatura": 24.26,
+      "umidadeAr": 51.75,
+      "precipitacao24h": 5.2,
+      "dataHora": "2026-09-01T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 339,
+      "talhaoId": 5,
+      "umidadeSolo": 25.5,
+      "temperatura": 20.27,
+      "umidadeAr": 72.17,
+      "precipitacao24h": 0.8,
+      "dataHora": "2026-09-02T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 340,
+      "talhaoId": 5,
+      "umidadeSolo": 23.1,
+      "temperatura": 20.5,
+      "umidadeAr": 69.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-03T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 341,
+      "talhaoId": 5,
+      "umidadeSolo": 22.1,
+      "temperatura": 22.12,
+      "umidadeAr": 61.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-04T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 342,
+      "talhaoId": 5,
+      "umidadeSolo": 21.5,
+      "temperatura": 23.16,
+      "umidadeAr": 59.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-05T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 343,
+      "talhaoId": 5,
+      "umidadeSolo": 24.0,
+      "temperatura": 20.98,
+      "umidadeAr": 80.54,
+      "precipitacao24h": 2.4,
+      "dataHora": "2026-09-06T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 344,
+      "talhaoId": 5,
+      "umidadeSolo": 32.5,
+      "temperatura": 20.15,
+      "umidadeAr": 87.83,
+      "precipitacao24h": 9.4,
+      "dataHora": "2026-09-07T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 345,
+      "talhaoId": 5,
+      "umidadeSolo": 36.9,
+      "temperatura": 19.64,
+      "umidadeAr": 90.08,
+      "precipitacao24h": 7.2,
+      "dataHora": "2026-09-08T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 346,
+      "talhaoId": 5,
+      "umidadeSolo": 34.5,
+      "temperatura": 22.28,
+      "umidadeAr": 78.75,
+      "precipitacao24h": 0.6,
+      "dataHora": "2026-09-09T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 347,
+      "talhaoId": 5,
+      "umidadeSolo": 40.6,
+      "temperatura": 23.0,
+      "umidadeAr": 75.21,
+      "precipitacao24h": 10.4,
+      "dataHora": "2026-09-10T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 348,
+      "talhaoId": 5,
+      "umidadeSolo": 36.6,
+      "temperatura": 24.41,
+      "umidadeAr": 60.29,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-11T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 349,
+      "talhaoId": 5,
+      "umidadeSolo": 33.6,
+      "temperatura": 23.49,
+      "umidadeAr": 58.62,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-12T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 350,
+      "talhaoId": 5,
+      "umidadeSolo": 30.5,
+      "temperatura": 22.75,
+      "umidadeAr": 65.79,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-13T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 351,
+      "talhaoId": 5,
+      "umidadeSolo": 37.7,
+      "temperatura": 21.08,
+      "umidadeAr": 81.58,
+      "precipitacao24h": 12.6,
+      "dataHora": "2026-09-14T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 352,
+      "talhaoId": 5,
+      "umidadeSolo": 38.7,
+      "temperatura": 20.24,
+      "umidadeAr": 82.0,
+      "precipitacao24h": 7.0,
+      "dataHora": "2026-09-15T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 353,
+      "talhaoId": 5,
+      "umidadeSolo": 35.5,
+      "temperatura": 21.55,
+      "umidadeAr": 74.71,
+      "precipitacao24h": 1.0,
+      "dataHora": "2026-09-16T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 354,
+      "talhaoId": 5,
+      "umidadeSolo": 31.3,
+      "temperatura": 22.14,
+      "umidadeAr": 72.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-17T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 355,
+      "talhaoId": 5,
+      "umidadeSolo": 29.7,
+      "temperatura": 22.05,
+      "umidadeAr": 70.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-18T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 356,
+      "talhaoId": 5,
+      "umidadeSolo": 28.5,
+      "temperatura": 22.2,
+      "umidadeAr": 65.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-19T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 357,
+      "talhaoId": 5,
+      "umidadeSolo": 27.1,
+      "temperatura": 22.96,
+      "umidadeAr": 59.17,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-20T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 358,
+      "talhaoId": 5,
+      "umidadeSolo": 23.9,
+      "temperatura": 23.07,
+      "umidadeAr": 59.71,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-21T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 359,
+      "talhaoId": 5,
+      "umidadeSolo": 22.4,
+      "temperatura": 22.6,
+      "umidadeAr": 66.54,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-09-22T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 360,
+      "talhaoId": 5,
+      "umidadeSolo": 22.9,
+      "temperatura": 20.37,
+      "umidadeAr": 78.42,
+      "precipitacao24h": 0.6,
+      "dataHora": "2026-09-23T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 361,
+      "talhaoId": 5,
+      "umidadeSolo": 22.7,
+      "temperatura": 21.83,
+      "umidadeAr": 72.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-24T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 362,
+      "talhaoId": 5,
+      "umidadeSolo": 22.7,
+      "temperatura": 22.9,
+      "umidadeAr": 72.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-25T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 363,
+      "talhaoId": 5,
+      "umidadeSolo": 22.5,
+      "temperatura": 24.64,
+      "umidadeAr": 63.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-26T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 364,
+      "talhaoId": 5,
+      "umidadeSolo": 22.6,
+      "temperatura": 24.96,
+      "umidadeAr": 62.54,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-27T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 365,
+      "talhaoId": 5,
+      "umidadeSolo": 24.3,
+      "temperatura": 24.9,
+      "umidadeAr": 59.17,
+      "precipitacao24h": 2.2,
+      "dataHora": "2026-09-28T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 366,
+      "talhaoId": 5,
+      "umidadeSolo": 23.0,
+      "temperatura": 24.75,
+      "umidadeAr": 48.33,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-29T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 367,
+      "talhaoId": 5,
+      "umidadeSolo": 21.9,
+      "temperatura": 23.72,
+      "umidadeAr": 61.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-09-30T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 368,
+      "talhaoId": 5,
+      "umidadeSolo": 22.5,
+      "temperatura": 24.03,
+      "umidadeAr": 63.04,
+      "precipitacao24h": 1.6,
+      "dataHora": "2026-10-01T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 369,
+      "talhaoId": 5,
+      "umidadeSolo": 31.9,
+      "temperatura": 18.64,
+      "umidadeAr": 93.92,
+      "precipitacao24h": 11.2,
+      "dataHora": "2026-10-02T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 370,
+      "talhaoId": 5,
+      "umidadeSolo": 33.6,
+      "temperatura": 18.95,
+      "umidadeAr": 93.29,
+      "precipitacao24h": 3.8,
+      "dataHora": "2026-10-03T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 371,
+      "talhaoId": 5,
+      "umidadeSolo": 35.8,
+      "temperatura": 21.65,
+      "umidadeAr": 80.17,
+      "precipitacao24h": 5.2,
+      "dataHora": "2026-10-04T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 372,
+      "talhaoId": 5,
+      "umidadeSolo": 57.7,
+      "temperatura": 18.73,
+      "umidadeAr": 96.67,
+      "precipitacao24h": 29.6,
+      "dataHora": "2026-10-05T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 373,
+      "talhaoId": 5,
+      "umidadeSolo": 51.6,
+      "temperatura": 21.02,
+      "umidadeAr": 86.21,
+      "precipitacao24h": 0.6,
+      "dataHora": "2026-10-06T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 374,
+      "talhaoId": 5,
+      "umidadeSolo": 46.2,
+      "temperatura": 22.18,
+      "umidadeAr": 80.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-07T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 375,
+      "talhaoId": 5,
+      "umidadeSolo": 41.4,
+      "temperatura": 24.24,
+      "umidadeAr": 64.21,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-08T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 376,
+      "talhaoId": 5,
+      "umidadeSolo": 35.2,
+      "temperatura": 24.61,
+      "umidadeAr": 58.25,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-09T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 377,
+      "talhaoId": 5,
+      "umidadeSolo": 31.1,
+      "temperatura": 24.28,
+      "umidadeAr": 62.08,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-10T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 378,
+      "talhaoId": 5,
+      "umidadeSolo": 32.1,
+      "temperatura": 23.61,
+      "umidadeAr": 66.79,
+      "precipitacao24h": 4.6,
+      "dataHora": "2026-10-11T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 379,
+      "talhaoId": 5,
+      "umidadeSolo": 27.3,
+      "temperatura": 21.78,
+      "umidadeAr": 75.21,
+      "precipitacao24h": 1.6,
+      "dataHora": "2026-10-12T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 380,
+      "talhaoId": 5,
+      "umidadeSolo": 25.2,
+      "temperatura": 24.29,
+      "umidadeAr": 63.46,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-13T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 381,
+      "talhaoId": 5,
+      "umidadeSolo": 32.0,
+      "temperatura": 22.14,
+      "umidadeAr": 77.67,
+      "precipitacao24h": 9.6,
+      "dataHora": "2026-10-14T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 382,
+      "talhaoId": 5,
+      "umidadeSolo": 68.0,
+      "temperatura": 21.4,
+      "umidadeAr": 81.67,
+      "precipitacao24h": 47.2,
+      "dataHora": "2026-10-15T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 383,
+      "talhaoId": 5,
+      "umidadeSolo": 57.5,
+      "temperatura": 22.02,
+      "umidadeAr": 76.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-16T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 384,
+      "talhaoId": 5,
+      "umidadeSolo": 49.5,
+      "temperatura": 22.55,
+      "umidadeAr": 74.5,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-17T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 385,
+      "talhaoId": 5,
+      "umidadeSolo": 42.8,
+      "temperatura": 20.6,
+      "umidadeAr": 70.0,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-18T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 386,
+      "talhaoId": 5,
+      "umidadeSolo": 37.3,
+      "temperatura": 20.72,
+      "umidadeAr": 57.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-19T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 387,
+      "talhaoId": 5,
+      "umidadeSolo": 33.3,
+      "temperatura": 21.94,
+      "umidadeAr": 51.96,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-20T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 388,
+      "talhaoId": 5,
+      "umidadeSolo": 29.3,
+      "temperatura": 22.68,
+      "umidadeAr": 68.04,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-21T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 389,
+      "talhaoId": 5,
+      "umidadeSolo": 35.0,
+      "temperatura": 20.8,
+      "umidadeAr": 80.54,
+      "precipitacao24h": 15.6,
+      "dataHora": "2026-10-22T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 390,
+      "talhaoId": 5,
+      "umidadeSolo": 35.5,
+      "temperatura": 20.85,
+      "umidadeAr": 81.04,
+      "precipitacao24h": 4.2,
+      "dataHora": "2026-10-23T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 391,
+      "talhaoId": 5,
+      "umidadeSolo": 32.5,
+      "temperatura": 22.75,
+      "umidadeAr": 74.88,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-24T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 392,
+      "talhaoId": 5,
+      "umidadeSolo": 33.6,
+      "temperatura": 22.14,
+      "umidadeAr": 82.46,
+      "precipitacao24h": 3.8,
+      "dataHora": "2026-10-25T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 393,
+      "talhaoId": 5,
+      "umidadeSolo": 32.0,
+      "temperatura": 22.88,
+      "umidadeAr": 76.62,
+      "precipitacao24h": 0.2,
+      "dataHora": "2026-10-26T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 394,
+      "talhaoId": 5,
+      "umidadeSolo": 30.9,
+      "temperatura": 22.58,
+      "umidadeAr": 72.58,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-27T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 395,
+      "talhaoId": 5,
+      "umidadeSolo": 30.0,
+      "temperatura": 21.14,
+      "umidadeAr": 81.83,
+      "precipitacao24h": 0.0,
+      "dataHora": "2026-10-28T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 396,
+      "talhaoId": 5,
+      "umidadeSolo": 52.5,
+      "temperatura": 21.02,
+      "umidadeAr": 87.08,
+      "precipitacao24h": 31.2,
+      "dataHora": "2026-10-29T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 397,
+      "talhaoId": 5,
+      "umidadeSolo": 72.2,
+      "temperatura": 20.75,
+      "umidadeAr": 91.08,
+      "precipitacao24h": 33.0,
+      "dataHora": "2026-10-30T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    },
+    {
+      "id": 398,
+      "talhaoId": 5,
+      "umidadeSolo": 69.0,
+      "temperatura": 21.44,
+      "umidadeAr": 85.33,
+      "precipitacao24h": 9.8,
+      "dataHora": "2026-10-31T12:00",
+      "fonte": "INMET A523 (Patrocinio/MG) · umidade do solo SIMULADA"
+    }
+  ]
+}

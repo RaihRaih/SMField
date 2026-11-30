@@ -1,0 +1,20 @@
+{
+  "proximoId": 4,
+  "itens": [
+    {
+      "id": 1,
+      "nome": "[DEMO] Fazenda Boa Esperança",
+      "municipio": "Sorriso/MT"
+    },
+    {
+      "id": 2,
+      "nome": "[DEMO] Fazenda Santa Helena",
+      "municipio": "Rio Verde/GO"
+    },
+    {
+      "id": 3,
+      "nome": "[DEMO] Sítio Cerrado Mineiro",
+      "municipio": "Patrocínio/MG"
+    }
+  ]
+}

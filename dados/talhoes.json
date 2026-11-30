@@ -1,0 +1,47 @@
+{
+  "proximoId": 7,
+  "itens": [
+    {
+      "id": 1,
+      "propriedadeId": 1,
+      "nome": "Talhão Soja 26/27",
+      "areaHectares": 120.0,
+      "cultura": "Soja"
+    },
+    {
+      "id": 2,
+      "propriedadeId": 1,
+      "nome": "Talhão Milho Safrinha",
+      "areaHectares": 95.0,
+      "cultura": "Milho"
+    },
+    {
+      "id": 3,
+      "propriedadeId": 2,
+      "nome": "Talhão Soja",
+      "areaHectares": 80.0,
+      "cultura": "Soja"
+    },
+    {
+      "id": 4,
+      "propriedadeId": 2,
+      "nome": "Talhão Milho Safrinha",
+      "areaHectares": 60.0,
+      "cultura": "Milho"
+    },
+    {
+      "id": 5,
+      "propriedadeId": 3,
+      "nome": "Talhão Café Catuaí",
+      "areaHectares": 15.0,
+      "cultura": "Café"
+    },
+    {
+      "id": 6,
+      "propriedadeId": 3,
+      "nome": "Talhão Café Novo",
+      "areaHectares": 5.0,
+      "cultura": "Café"
+    }
+  ]
+}

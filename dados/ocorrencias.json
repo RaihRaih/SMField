@@ -1,0 +1,26 @@
+{
+  "proximoId": 4,
+  "itens": [
+    {
+      "id": 1,
+      "talhaoId": 4,
+      "tipo": "FALTA_IRRIGACAO",
+      "descricao": "[DEMO] Estresse hídrico no fim do ciclo: folhas enroladas nas horas mais quentes.",
+      "data": "2026-08-28"
+    },
+    {
+      "id": 2,
+      "talhaoId": 3,
+      "tipo": "EXCESSO_AGUA",
+      "descricao": "[DEMO] Pontos de encharcamento nas linhas após chuva forte.",
+      "data": "2026-10-31"
+    },
+    {
+      "id": 3,
+      "talhaoId": 5,
+      "tipo": "PRAGA",
+      "descricao": "[DEMO] Minas de bicho-mineiro em folhas do terço superior.",
+      "data": "2026-10-20"
+    }
+  ]
+}
