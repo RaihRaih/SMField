@@ -253,7 +253,7 @@ Faixas aceitas no registro: umidades 0–100%, temperatura −20 a 60 °C, preci
 Conforme a documentação original do repositório:
 
 - README original: Arthur, Brener, João, Raissa e Tayná — Professora: Rafaela.
-- Visão do produto: Raissa, Tayná, João, Arthur Henrique, Brenner.
+- Visão do produto: Arthur, Brener, João, Raissa e Tayná.
 
 ## Documentação
 
