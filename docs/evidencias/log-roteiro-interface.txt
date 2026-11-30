@@ -1,0 +1,30 @@
+[ERRO município vazio] Dados inválidos :: O campo "Município" é obrigatório.
+[Cadastro propriedade] SMField :: Propriedade cadastrada com sucesso.
+[ERRO área negativa] Dados inválidos :: A área do talhão deve ser maior que zero.
+[Cadastro talhão] SMField :: Talhão cadastrado com sucesso.
+[ERRO letras em campo numérico] Dados inválidos :: O campo "Umidade do solo" deve conter apenas números (ex.: 12,5). Valor informado: "abc".
+[ERRO umidade 150] Dados inválidos :: O campo "Umidade do solo" deve estar entre 0 e 100 % (valor informado: 150).
+[ERRO indicador ausente] Dados inválidos :: Dados insuficientes: preencha os quatro indicadores para registrar e calcular o risco. Faltando: temperatura.
+[Registro 1 de indicadores] SMField :: Indicadores registrados. Índice de risco: 0 (BAIXO).
+Dashboard linhas: 1
+[Registro 2 de indicadores] SMField :: Indicadores registrados. Índice de risco: 68 (ALTO).
+Histórico linhas: 2 | Alertas: 2
+Após reabrir — dashboard linhas: 1 | primeira linha: 1 | Fazenda Modelo | Talhão A | Milho | 12 | 68 | Alto | 18/11/2026 10:16 | 
+[Confirmação carga demo] Dados de demonstração :: Carregar a demonstração em três polos do agronegócio, com clima REAL do INMET?  • Sorriso/MT — soja e milho safrinha (estação A904) • Rio Verde/GO — soja e milho safrinha (estação A025) • Patrocínio/MG — café (estação A523)  Municípios e clima (temperatura, umidade do ar, chuva) são reais. Propriedades, talhões e ocorrências são fictícios [DEMO]; a umidade do solo é simulada.
+[Carga demo concluída] SMField :: Dados de demonstração carregados.
+Dashboard demo linhas: 7
+   5 | [DEMO] Fazenda Santa Helena | Talhão Milho Safrinha | Milho | 60 | 68 | Alto | 31/08/2026 12:00 | 
+   1 | Fazenda Modelo | Talhão A | Milho | 12 | 68 | Alto | 18/11/2026 10:16 | 
+   4 | [DEMO] Fazenda Santa Helena | Talhão Soja | Soja | 80 | 53 | Médio | 31/10/2026 12:00 | 
+   3 | [DEMO] Fazenda Boa Esperança | Talhão Milho Safrinha | Milho | 95 | 45 | Médio | 30/06/2026 12:00 | 
+   2 | [DEMO] Fazenda Boa Esperança | Talhão Soja 26/27 | Soja | 120 | 28 | Baixo | 31/10/2026 12:00 | 
+   6 | [DEMO] Sítio Cerrado Mineiro | Talhão Café Catuaí | Café | 15 | 8 | Baixo | 31/10/2026 12:00 | 
+   7 | [DEMO] Sítio Cerrado Mineiro | Talhão Café Novo | Café | 5 | — | Não calculado | — | 
+Alertas demo: 7
+[Registro de ocorrência] SMField :: Ocorrência registrada com sucesso.
+Compatibilidade: 3 cultura(s) potencialmente compatível(is) segundo a base simulada.
+[Edição de talhão (área 14,5)] SMField :: Talhão alterado com sucesso.
+Talhão A após edição: área 14,5
+[Confirmação de exclusão (respondendo NÃO)] Confirmar exclusão :: Excluir o talhão "Talhão A"?  Também serão removidos 2 registro(s) de indicadores (histórico) e 0 ocorrência(s) vinculados a ele. Esta ação não pode ser desfeita.
+Talhões após cancelar exclusão: 7
+FIM OK
