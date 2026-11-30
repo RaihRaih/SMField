@@ -1,0 +1,161 @@
+import javax.imageio.ImageIO;
+import javax.swing.*;
+import java.awt.*;
+import java.io.*;
+import java.lang.reflect.*;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.*;
+import java.util.List;
+
+/** RT-05: executa os casos de valores-limite clicando nos componentes reais da interface Swing. */
+public class RoteiroBordas {
+    static PrintWriter log;
+    static Robot robot;
+    static int shot = 0;
+    static final DateTimeFormatter F = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm");
+
+    public static void main(String[] a) throws Exception {
+        log = new PrintWriter(new FileWriter("/tmp/gui/log.txt"), true);
+        log.println("Execução: " + LocalDateTime.now().format(F));
+        robot = new Robot();
+        ui.AppMain.main(new String[0]);
+        JFrame f = esperarFrame();
+        f.setSize(1366, 850); f.setLocation(0, 0);
+        pausa(800);
+        JTabbedPane abas = (JTabbedPane) campo(f, "abas");
+        Object pProp = abas.getComponentAt(1), pTal = abas.getComponentAt(2), pInd = abas.getComponentAt(3);
+
+        aba(abas, 1);
+        texto(pProp, "campoNome", "Sítio Teste de Limites"); texto(pProp, "campoMunicipio", "Uberlândia");
+        clicarEResponder(pProp, "botaoSalvar", "Pre-condicao propriedade", 0);
+
+        aba(abas, 2);
+        texto(pTal, "campoNome", "Talhão Limite");
+        SwingUtilities.invokeAndWait(() -> ((JComboBox<?>) campoSilencioso(pTal, "comboCultura")).setSelectedItem("Soja"));
+        texto(pTal, "campoArea", "0");
+        clicarEResponder(pTal, "botaoSalvar", "B1 area 0", 0);
+        texto(pTal, "campoArea", "0,01");
+        clicarEResponder(pTal, "botaoSalvar", "B2 area 0,01", 0);
+        foto("talhao-area-minima");
+
+        aba(abas, 3);
+        LocalDateTime base = LocalDateTime.now().minusDays(2).withMinute(0);
+        caso(pInd, "B3 minimos 0 -20 0 0", "0", "-20", "0", "0", base);
+        caso(pInd, "B4 maximos 100 60 100 500", "100", "60", "100", "500", base.plusHours(1));
+        caso(pInd, "B5 solo 100,1", "100,1", "25", "60", "10", base.plusHours(2));
+        caso(pInd, "B6 solo -0,1", "-0,1", "25", "60", "10", base.plusHours(2));
+        caso(pInd, "B7 temperatura 60,1", "50", "60,1", "60", "10", base.plusHours(2));
+        caso(pInd, "B8 temperatura -20,1", "50", "-20,1", "60", "10", base.plusHours(2));
+        caso(pInd, "B9 umidade do ar 100,1", "50", "25", "100,1", "10", base.plusHours(2));
+        caso(pInd, "B10 precipitacao 500,1", "50", "25", "60", "500,1", base.plusHours(2));
+        caso(pInd, "B11 data futura", "50", "25", "60", "10", LocalDateTime.now().plusDays(1).withMinute(0));
+        aba(abas, 6);
+        foto("historico-apos-bordas");
+        Object pHist = abas.getComponentAt(6);
+        log.println("Histórico do talhão: " + ((JTable) campo(pHist, "tabelaHistorico")).getRowCount() + " registro(s) aceito(s)");
+        log.println("FIM OK");
+        log.close();
+        System.exit(0);
+    }
+
+    static void caso(Object p, String rotulo, String solo, String t, String ar, String prec, LocalDateTime quando) throws Exception {
+        preencherIndicadores(p, solo, t, ar, prec);
+        texto(p, "campoDataHora", quando.format(F));
+        clicarEResponder(p, "botaoSalvar", rotulo, 0);
+    }
+
+    static void preencherIndicadores(Object p, String solo, String t, String ar, String prec) throws Exception {
+        texto(p, "campoSolo", solo); texto(p, "campoTemperatura", t); texto(p, "campoAr", ar); texto(p, "campoPrecipitacao", prec);
+    }
+
+    static int linhas(Object painel) throws Exception { return ((JTable) campo(painel, "tabela")).getRowCount(); }
+
+    static String linha(Object painel, int r) throws Exception {
+        JTable t = (JTable) campo(painel, "tabela");
+        StringBuilder sb = new StringBuilder();
+        for (int c = 0; c < t.getModel().getColumnCount(); c++) sb.append(t.getModel().getValueAt(t.convertRowIndexToModel(r), c)).append(" | ");
+        return sb.toString();
+    }
+
+    static void aba(JTabbedPane abas, int i) throws Exception {
+        SwingUtilities.invokeAndWait(() -> abas.setSelectedIndex(i));
+        pausa(400);
+    }
+
+    static void texto(Object p, String nome, String v) throws Exception {
+        Object c = campo(p, nome);
+        SwingUtilities.invokeAndWait(() -> ((javax.swing.text.JTextComponent) c).setText(v));
+    }
+
+    static void clicarEResponder(Object p, String botao, String rotulo, int opcao) throws Exception {
+        JButton b = (JButton) campo(p, botao);
+        SwingUtilities.invokeLater(b::doClick);
+        responder(rotulo, opcao);
+    }
+
+    /** Espera um diálogo modal, registra título e mensagem, tira foto e clica na opção indicada. */
+    static void responder(String rotulo, int opcao) throws Exception {
+        JDialog d = null;
+        for (int i = 0; i < 60 && d == null; i++) {
+            pausa(100);
+            for (Window w : Window.getWindows()) if (w instanceof JDialog jd && jd.isShowing()) d = jd;
+        }
+        if (d == null) { log.println("[" + rotulo + "] nenhum diálogo apareceu!"); return; }
+        pausa(300);
+        JOptionPane op = achar(d.getContentPane(), JOptionPane.class);
+        String msg = op == null ? "?" : String.valueOf(op.getMessage()).replace('\n', ' ');
+        log.println("[" + rotulo + "] " + d.getTitle() + " :: " + msg);
+        foto("dlg-" + rotulo.replaceAll("[^A-Za-z0-9]+", "_"));
+        List<JButton> botoes = new ArrayList<>();
+        coletar(d.getContentPane(), JButton.class, botoes);
+        JButton alvo = botoes.get(Math.min(opcao, botoes.size() - 1));
+        SwingUtilities.invokeLater(alvo::doClick);
+        pausa(500);
+    }
+
+    static <T> T achar(Container c, Class<T> tipo) {
+        for (Component x : c.getComponents()) {
+            if (tipo.isInstance(x)) return tipo.cast(x);
+            if (x instanceof Container cc) { T r = achar(cc, tipo); if (r != null) return r; }
+        }
+        return null;
+    }
+
+    static <T> void coletar(Container c, Class<T> tipo, List<T> out) {
+        for (Component x : c.getComponents()) {
+            if (tipo.isInstance(x)) out.add(tipo.cast(x));
+            if (x instanceof Container cc) coletar(cc, tipo, out);
+        }
+    }
+
+    static Object campo(Object o, String nome) throws Exception {
+        Class<?> c = o.getClass();
+        while (c != null) {
+            try { Field f = c.getDeclaredField(nome); f.setAccessible(true); return f.get(o); }
+            catch (NoSuchFieldException e) { c = c.getSuperclass(); }
+        }
+        throw new NoSuchFieldException(nome);
+    }
+
+    static Object campoSilencioso(Object o, String nome) {
+        try { return campo(o, nome); } catch (Exception e) { throw new RuntimeException(e); }
+    }
+
+    static JFrame esperarFrame() throws Exception {
+        for (int i = 0; i < 100; i++) {
+            for (Frame fr : Frame.getFrames()) if (fr instanceof JFrame jf && jf.isShowing()) return jf;
+            pausa(100);
+        }
+        throw new IllegalStateException("janela não abriu");
+    }
+
+    static void foto(String nome) throws Exception {
+        pausa(250);
+        Dimension d = Toolkit.getDefaultToolkit().getScreenSize();
+        ImageIO.write(robot.createScreenCapture(new Rectangle(0, 0, Math.min(d.width, 1366), Math.min(d.height, 850))),
+                "png", new File(String.format("/tmp/gui/%02d-%s.png", shot++, nome)));
+    }
+
+    static void pausa(long ms) { try { Thread.sleep(ms); } catch (InterruptedException e) { } }
+}
