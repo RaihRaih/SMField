@@ -6,7 +6,7 @@ Esta pasta guarda a ferramenta usada para gerar a base climática real que o SMF
 
 - **Fonte:** dados históricos das estações meteorológicas automáticas do INMET (Instituto Nacional de Meteorologia), portal de dados históricos: https://portal.inmet.gov.br/dadoshistoricos
 - **Período incluído no projeto:** 01/01/2026 a 31/10/2026 (arquivo anual `2026.zip`, com 634 estações).
-- **Tratamento:** script `tratar_inmet.py` (Python + pandas), recebido de um colaborador da equipe. Ele converte os registros horários (UTC) para dias no horário de Brasília e descarta dias com menos de 20 horas válidas.
+- **Tratamento:** script `tratar_inmet.py` (Python + pandas). Ele converte os registros horários (UTC) para dias no horário de Brasília e descarta dias com menos de 20 horas válidas.
 
 ## Arquivos usados pelo programa
 
