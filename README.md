@@ -264,6 +264,8 @@ Conforme a documentação original do repositório:
 - Sprint 1 (recomendador por região): `docs/sprint-1-cli-java.md`
 - Relatório da Sprint 2: `docs/relatorio-sprint-2.md`
 - Pitch: `docs/pitch-smfield.md`
+- Plano de teste: `docs/testes/plano-de-teste.md`
+- Roteiros de teste (RT-01 a RT-08, com resultados e evidências): `docs/testes/roteiros-de-teste.md`
 - Evidências (telas e roteiro de teste): `docs/evidencias/`
 
 ## Licença

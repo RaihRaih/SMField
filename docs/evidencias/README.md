@@ -84,3 +84,27 @@ Capturas de todas as seções na interface nova, com os dados de demonstração 
 | Janela "Como o risco é calculado" | `interface/13-modelo-de-risco.png` |
 
 Build após a modernização: **192 testes, 0 falhas** (17 cenários Cucumber), `All coverage checks have been met`.
+
+---
+
+## 5. Valores-limite (roteiro RT-05)
+
+Executado em 30/11/2026 na interface real, sobre a versão da branch `main`, com a ferramenta `bordas/RoteiroBordas.java.txt` (não faz parte do build). Registro completo em `bordas/log-roteiro-bordas.txt`.
+
+| Caso | Entrada | Resultado observado | Tela |
+|---|---|---|---|
+| Área no limite inferior | 0 ha | "A área do talhão deve ser maior que zero." | `bordas/01-area-zero-rejeitada.png` |
+| Menor área positiva | 0,01 ha | "Talhão cadastrado com sucesso." | `bordas/02-area-0-01-aceita.png` |
+| Mínimos aceitos | solo 0 %, −20 °C, ar 0 %, chuva 0 mm | Registrado; índice 90 (ALTO) | `bordas/03-minimos-aceitos.png` |
+| Máximos aceitos | solo 100 %, 60 °C, ar 100 %, chuva 500 mm | Registrado; índice 100 (ALTO) | `bordas/04-maximos-aceitos.png` |
+| Umidade do solo acima do máximo | 100,1 | "…deve estar entre 0 e 100 % (valor informado: 100.1)." | `bordas/05-solo-100-1-rejeitado.png` |
+| Umidade do solo abaixo do mínimo | −0,1 | "…deve estar entre 0 e 100 % (valor informado: -0.1)." | `bordas/06-solo-menos-0-1-rejeitado.png` |
+| Temperatura acima do máximo | 60,1 | "…deve estar entre -20 e 60 °C (valor informado: 60.1)." | `bordas/07-temperatura-60-1-rejeitada.png` |
+| Temperatura abaixo do mínimo | −20,1 | "…deve estar entre -20 e 60 °C (valor informado: -20.1)." | `bordas/08-temperatura-menos-20-1-rejeitada.png` |
+| Umidade do ar acima do máximo | 100,1 | "…deve estar entre 0 e 100 % (valor informado: 100.1)." | `bordas/09-umidade-ar-100-1-rejeitada.png` |
+| Precipitação acima do máximo | 500,1 | "…deve estar entre 0 e 500 mm (valor informado: 500.1)." | `bordas/10-precipitacao-500-1-rejeitada.png` |
+| Data futura | amanhã | "A data e hora do registro não pode estar no futuro." | `bordas/11-data-futura-rejeitada.png` |
+| Histórico ao final | — | Só os 2 registros válidos foram gravados | `bordas/12-historico-so-valores-validos.png` |
+
+O plano de teste e todos os roteiros (RT-01 a RT-08) estão em `docs/testes/`.
+
