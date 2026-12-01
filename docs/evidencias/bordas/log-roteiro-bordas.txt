@@ -1,0 +1,15 @@
+Execução: 30/11/2026 10:28
+[Pre-condicao propriedade] SMField :: Propriedade cadastrada com sucesso.
+[B1 area 0] Dados inválidos :: A área do talhão deve ser maior que zero.
+[B2 area 0,01] SMField :: Talhão cadastrado com sucesso.
+[B3 minimos 0 -20 0 0] SMField :: Indicadores registrados. Índice de risco: 90 (ALTO).
+[B4 maximos 100 60 100 500] SMField :: Indicadores registrados. Índice de risco: 100 (ALTO).
+[B5 solo 100,1] Dados inválidos :: O campo "Umidade do solo" deve estar entre 0 e 100 % (valor informado: 100.1).
+[B6 solo -0,1] Dados inválidos :: O campo "Umidade do solo" deve estar entre 0 e 100 % (valor informado: -0.1).
+[B7 temperatura 60,1] Dados inválidos :: O campo "Temperatura" deve estar entre -20 e 60 °C (valor informado: 60.1).
+[B8 temperatura -20,1] Dados inválidos :: O campo "Temperatura" deve estar entre -20 e 60 °C (valor informado: -20.1).
+[B9 umidade do ar 100,1] Dados inválidos :: O campo "Umidade do ar" deve estar entre 0 e 100 % (valor informado: 100.1).
+[B10 precipitacao 500,1] Dados inválidos :: O campo "Precipitação (24 h)" deve estar entre 0 e 500 mm (valor informado: 500.1).
+[B11 data futura] Dados inválidos :: A data e hora do registro não pode estar no futuro.
+Histórico do talhão: 2 registro(s) aceito(s)
+FIM OK
